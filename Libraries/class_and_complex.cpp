@@ -9,12 +9,12 @@ complex::complex() {
     imag = 0.0;
 }
 
-complex::complex(double r) {
+complex::complex(float r) {
     real = r;
     imag = 0.0;
 }
 
-complex::complex(double r, double i) {
+complex::complex(float r, float i) {
     real = r;
     imag = i;
 }
@@ -59,19 +59,19 @@ void complex::fill_complex() {
 }
 
 
-double complex::get_real() const {
+float complex::get_real() const {
     return real;
 }
 
-double complex::get_imag() const {
+float complex::get_imag() const {
     return imag;
 }
 
-void complex::set_real(double r) {
+void complex::set_real(float r) {
     real = r;
 }
 
-void complex::set_imag(double i) {
+void complex::set_imag(float i) {
     imag = i;
 }
 
@@ -91,7 +91,7 @@ complex complex::mul(complex other) const {
 }
 
 complex complex::div(complex other) const {
-    double denom = other.real * other.real + other.imag * other.imag;
+    float denom = other.real * other.real + other.imag * other.imag;
     if (denom == 0.0) {
         return complex(0.0, 0.0);
     }

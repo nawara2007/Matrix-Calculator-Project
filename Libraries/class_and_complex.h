@@ -1,25 +1,23 @@
 #ifndef CLASS_AND_COMPLEX_H
 #define CLASS_AND_COMPLEX_H
 
-
-
 class complex {
 private:
-    double real;
-    double imag;
+    float real;
+    float imag;
 
 public:
     complex();
-    complex(double r);
-    complex(double r, double i);
+    complex(float r);
+    complex(float r, float i);
 
     void display_complex() const;
     void fill_complex();
 
-    double get_real() const;
-    double get_imag() const;
-    void set_real(double r);
-    void set_imag(double i);
+    float get_real() const;
+    float get_imag() const;
+    void set_real(float r);
+    void set_imag(float i);
 
     complex add(complex other) const;
     complex sub(complex other) const;

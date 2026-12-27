@@ -61,12 +61,10 @@ void is_invertible(const matrix& mat) // is sqaure and has a non-zero determinan
 		cout << "Error" << endl;
 		exit(1);
 	}
-	return;
 }
 
 void is_divisible(const matrix& mat1, const matrix& mat2) // for division [is_invertible for mat2 and can_multiply mat1, mat2]
 {
 	is_invertible(mat2);
 	can_multiply(mat1, mat2);
-	return;
 }
