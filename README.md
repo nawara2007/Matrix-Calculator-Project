@@ -72,7 +72,7 @@ The program prints `ERROR` and exits for invalid input, such as a malformed matr
 
 ## Architecture & Flow Diagram
 
-![Matrix Calculator Diagram](Matrix Calculator Diagram.png)
+![Matrix Calculator Diagram](diagram/MatrixCalculatorDiagram.png)
 
 ## Team
 
