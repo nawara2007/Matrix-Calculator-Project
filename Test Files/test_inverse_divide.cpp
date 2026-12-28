@@ -51,6 +51,7 @@ int test_inverse_divide_main()
 	C.set_element(2, 0, complex(1));
 	C.set_element(2, 1, complex(1));
 	C.set_element(2, 2, complex(0, 1));
+	C.display_matrix();
 
 	matrix result3 = inverseMatrix(C);
 

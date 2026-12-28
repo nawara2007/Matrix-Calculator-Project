@@ -1,0 +1,16 @@
+﻿  basic.cpp
+  class_and_complex.cpp
+  det_power.cpp
+  inputs_and_errors_handler.cpp
+  inverse_divide.cpp
+  parse_matrix.cpp
+  MatrixProject.cpp
+  test_basic.cpp
+  test_class_and_complex.cpp
+  test_det_power.cpp
+C:\Users\mohamed nawara\source\repos\MatrixProject\MatrixProject\Test Files\test_det_power.cpp(12,30): warning C4305: 'argument': truncation from 'double' to 'float'
+  test_general.cpp
+  test_inverse_divide.cpp
+  test_parse_matrix.cpp
+  Generating Code...
+  MatrixProject.vcxproj -> C:\Users\mohamed nawara\source\repos\MatrixProject\x64\Debug\MatrixProject.exe

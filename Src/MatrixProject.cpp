@@ -19,7 +19,7 @@ int main()
 	//test_basic_main(); //passed
 	//test_class_and_complex_main(); //passed
 	//test_det_power_main(); //passed
-	//test_inverse_divide_main(); //passed
+	test_inverse_divide_main(); //passed
 	//test_parse_matrix_main(); //passed
 	
 	/*----Test with the 8 examples from the project description----*/
