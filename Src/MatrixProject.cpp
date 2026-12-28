@@ -76,9 +76,13 @@ int main()
 			if (power_int > 0)
 			{
 				powerMatrix(matrix1, power_int, result, ok);
-
+				result.display_matrix();
 			}
-			result.display_matrix();
+			else
+			{
+				cout << "ERROR" << endl;
+				exit(1);
+			}
 			break;
 		}
 		case 'T':
@@ -109,6 +113,7 @@ int main()
 		}
 		default:
 			cout << "ERROR" << endl;
+			exit(1);
 	}
 
 	return 0;

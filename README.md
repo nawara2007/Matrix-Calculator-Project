@@ -4,6 +4,11 @@ CSE231s Computer Programming project, Fall 2026.
 
 A C++ console program that performs operations on real and complex matrices up to 100 x 100.
 
+## Demo Video
+
+Watch a walkthrough and demonstration of the Matrix Calculator on YouTube:
+[Matrix Calculator Project Demo](https://youtu.be/DEKjnt4Zxt0)
+
 ## Environment
 
 | Item | Used |
@@ -65,13 +70,17 @@ Output:
 
 The program prints `ERROR` and exits for invalid input, such as a malformed matrix, mismatched sizes, a non-square matrix where a square one is needed, or an invalid power.
 
+## Architecture & Flow Diagram
+
+![Matrix Calculator Diagram](Matrix Calculator Diagram.png)
+
 ## Team
 
-| Name | ID | Part |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Student name | Student ID | Class(es) / function(s) written | Test file |
+|---|---|---|---|
+| Aly Walid | 2500518 | matrix and complex classes | `test_class_and_complex.cpp` |
+| Sherif Mohamed | 2500288 | parse Matrix | `test_parse_matrix.cpp` |
+| Shahd Yasser | 2500418 | Basic operations (add, subtract, multiply, transpose) | `test_basic.cpp` |
+| Shahd Emad | 2500309 | Determinant and power functions | `test_det_power.cpp` |
+| Ali Osama | 2500346 | Inverse and divide functions | `test_inverse_divide.cpp` |
+| Mohamed Mostafa | 2500560 | Inputs and errors handler, integration in main program | `test_general.cpp` |
