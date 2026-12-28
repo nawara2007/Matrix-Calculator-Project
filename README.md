@@ -7,7 +7,7 @@ A C++ console program that performs operations on real and complex matrices up t
 ## Demo Video
 
 Watch a walkthrough and demonstration of the Matrix Calculator on YouTube:
-[Matrix Calculator Project Demo](https://youtu.be/DEKjnt4Zxt0)
+[Matrix Calculator Project Demo](https://youtu.be/iBR3wd5bzFM)
 
 ## Environment
 
